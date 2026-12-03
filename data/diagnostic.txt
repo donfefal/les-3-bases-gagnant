@@ -1,47 +1,19 @@
-Dernière exécution : 2026-12-02T13:41:05.624Z
+Dernière exécution : 2026-12-03T17:56:45.791Z
 → journaux/c55cdcd9-JH_PMUB_DU_15-10-2026.pdf
   OK 2026-10-15 · Chantilly · Prix de la Vierge de Lorette (16 partants)
 → journal du 2026-12-03
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_03-12-2026.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMUB_DU_03-12-2026.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_03-12-2026_0.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMUB_DU_03-12-2026_0.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_03-12-2026_1.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMUB_DU_03-12-2026_1.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_03-12-2026_2.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMUB_DU_03-12-2026_2.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_03-12-2026.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMU_DU_03-12-2026.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_03-12-2026_0.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMU_DU_03-12-2026_0.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_03-12-2026_1.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMU_DU_03-12-2026_1.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_03-12-2026_2.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMU_DU_03-12-2026_2.pdf
-  introuvable (pas encore publié ?)
+  OK 2026-12-03 · Paris-Vincennes · Prix du Sap - Attele (18 partants)
 → journal du 2026-12-04
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_04-12-2026.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMUB_DU_04-12-2026.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_04-12-2026_0.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMUB_DU_04-12-2026_0.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_04-12-2026_1.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMUB_DU_04-12-2026_1.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_04-12-2026_2.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMUB_DU_04-12-2026_2.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_04-12-2026.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMU_DU_04-12-2026.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_04-12-2026_0.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMU_DU_04-12-2026_0.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_04-12-2026_1.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMU_DU_04-12-2026_1.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_04-12-2026_2.pdf
-  404  https://lonab.bf/sites/default/files/2026-11/JH_PMU_DU_04-12-2026_2.pdf
-  introuvable (pas encore publié ?)
+  OK 2026-12-04 · Paris-Vincennes Nocturne · Prix Aglaja (16 partants)
+→ journal du 2026-12-05
+  OK 2026-12-05 · Paris-Vincennes · Prix de Saint-Georges de Didonne (16 partants)
+→ résultat 2026-12-03 (41)
+  404  https://lonab.bf/sites/default/files/2026-12/Res41_03_12_2026.pdf
 → résultat 2026-12-02 (41)
-  404  https://lonab.bf/sites/default/files/2026-12/Res41_02_12_2026.pdf
+  OK arrivée 10-2-15-3-14
 → résultat 2026-12-01 (QUARTE)
   OK arrivée 12-10-11-6
-→ résultat 2026-11-30 (QUARTE)
-  OK arrivée 15-10-14-17
+→ rapports 2026-11-30 (QUARTE) OK
   404  https://lonab.bf/sites/default/files/2026-10/Res41_15_10_2026.pdf
-Bilan ajouté pour le 2026-11-30 : arrivée 15-10-14-17-2
+Bilan ajouté pour le 2026-12-01 : arrivée 12-10-11-6-2
+Bilan ajouté pour le 2026-12-02 : arrivée 10-2-15-3-14
