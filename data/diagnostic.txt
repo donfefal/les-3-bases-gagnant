@@ -1,8 +1,10 @@
-Dernière exécution : 2026-12-06T22:41:17.591Z
+Dernière exécution : 2026-12-07T18:48:02.932Z
 → journaux/c55cdcd9-JH_PMUB_DU_15-10-2026.pdf
   OK 2026-10-15 · Chantilly · Prix de la Vierge de Lorette (16 partants)
-→ journal du 2026-12-08
-  OK 2026-12-08 · Paris-Vincennes · Prix de Mantes-La-Jolie - Attele (15 partants)
+→ journal du 2026-12-09
+  OK 2026-12-09 · Paris-Vincennes · Prix de Portbail - Attele (14 partants)
+→ résultat 2026-12-07 (QUARTE)
+  OK arrivée 4-16-12-14
 → résultat 2026-12-05 (TIERCE)
   OK arrivée 11-15-13
   404  https://lonab.bf/sites/default/files/2026-10/Res41_15_10_2026.pdf
