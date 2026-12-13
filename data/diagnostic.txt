@@ -1,9 +1,11 @@
-Dernière exécution : 2026-12-12T21:48:36.081Z
+Dernière exécution : 2026-12-13T21:05:51.957Z
 → journaux/c55cdcd9-JH_PMUB_DU_15-10-2026.pdf
   OK 2026-10-15 · Chantilly · Prix de la Vierge de Lorette (16 partants)
-→ journal du 2026-12-14
-  OK 2026-12-14 · Chantilly · Prix de la Piste des Lions (15 partants)
+→ journal du 2026-12-15
+  OK 2026-12-15 · Pau · Prix Auguste de Castelbajacq (16 partants)
+→ résultat 2026-12-13 (41)
+  OK arrivée 18-10-3-7-2
 → résultat 2026-12-12 (TIERCE)
   OK arrivée 14-11-15
-→ rapports 2026-12-10 (QUARTE) OK
   404  https://lonab.bf/sites/default/files/2026-10/Res41_15_10_2026.pdf
+Bilan ajouté pour le 2026-12-13 : arrivée 18-10-3-7-2
