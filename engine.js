@@ -2,11 +2,11 @@
 var _basesKey = typeof pjKey !== "undefined" ? pjKey : require("./parser.js").pjKey;
 
 var BASES_FACTORS = [
-  { k: "forme", label: "Forme récente", w: 30 },
-  { k: "marche", label: "Avis du marché", w: 30 },
-  { k: "classe", label: "Classe (gains)", w: 10 },
+  { k: "forme", label: "Forme récente", w: 0 },
+  { k: "marche", label: "Avis du marché", w: 100 },
+  { k: "classe", label: "Classe (gains)", w: 0 },
   { k: "poids", label: "Avantage de poids", w: 0 },
-  { k: "apt", label: "Aptitudes du journal", w: 20 },
+  { k: "apt", label: "Aptitudes du journal", w: 0 },
   { k: "ent", label: "Entourage", w: 0 },
   { k: "chrono", label: "Chrono (trot)", w: 0 }
 ];
