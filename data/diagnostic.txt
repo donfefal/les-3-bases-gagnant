@@ -1,10 +1,19 @@
-Dernière exécution : 2026-12-21T22:52:49.822Z
+Dernière exécution : 2026-12-22T13:42:19.667Z
 → journaux/c55cdcd9-JH_PMUB_DU_15-10-2026.pdf
   OK 2026-10-15 · Chantilly · Prix de la Vierge de Lorette (16 partants)
-→ journal du 2026-12-23
-  OK 2026-12-23 · Deauville-La Touques · Prix de la Suisse Normande (15 partants)
+→ journal du 2026-12-24
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_24-12-2026.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_24-12-2026_0.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_24-12-2026_1.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_24-12-2026_2.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_24-12-2026.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_24-12-2026_0.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_24-12-2026_1.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_24-12-2026_2.pdf
+  introuvable (pas encore publié ?)
+→ résultat 2026-12-22 (QUARTE)
+  404  https://lonab.bf/sites/default/files/2026-12/Res_22_12_2026_QUARTE.pdf
 → résultat 2026-12-21 (QUARTE)
   OK arrivée 3-8-6-14
-→ résultat 2026-12-19 (TIERCE)
-  OK arrivée 16-9-15
   404  https://lonab.bf/sites/default/files/2026-10/Res41_15_10_2026.pdf
+Bilan ajouté pour le 2026-12-21 : arrivée 3-8-6-14-1
