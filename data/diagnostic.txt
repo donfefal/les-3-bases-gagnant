@@ -1,7 +1,24 @@
-Dernière exécution : 2026-12-29T22:04:06.958Z
+Dernière exécution : 2026-12-30T13:52:14.994Z
 → journaux/c55cdcd9-JH_PMUB_DU_15-10-2026.pdf
   OK 2026-10-15 · Chantilly · Prix de la Vierge de Lorette (16 partants)
-→ journal du 2026-12-31
-  OK 2026-12-31 · Paris-Vincennes · Prix de Salvanhac (15 partants)
-→ rapports 2026-12-28 (QUARTE) OK
+→ journal du 2027-01-01
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMUB_DU_01-01-2027.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_01-01-2027.pdf
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMUB_DU_01-01-2027_0.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_01-01-2027_0.pdf
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMUB_DU_01-01-2027_1.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_01-01-2027_1.pdf
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMUB_DU_01-01-2027_2.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_01-01-2027_2.pdf
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMU_DU_01-01-2027.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_01-01-2027.pdf
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMU_DU_01-01-2027_0.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_01-01-2027_0.pdf
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMU_DU_01-01-2027_1.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_01-01-2027_1.pdf
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMU_DU_01-01-2027_2.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_01-01-2027_2.pdf
+  introuvable (pas encore publié ?)
+→ résultat 2026-12-30 (41)
+  404  https://lonab.bf/sites/default/files/2026-12/Res41_30_12_2026.pdf
   404  https://lonab.bf/sites/default/files/2026-10/Res41_15_10_2026.pdf
