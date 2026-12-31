@@ -1,4 +1,4 @@
-Dernière exécution : 2026-12-31T14:04:58.857Z
+Dernière exécution : 2026-12-31T21:45:28.651Z
 → journaux/c55cdcd9-JH_PMUB_DU_15-10-2026.pdf
   OK 2026-10-15 · Chantilly · Prix de la Vierge de Lorette (16 partants)
 → journal du 2027-01-01
@@ -38,5 +38,5 @@ Dernière exécution : 2026-12-31T14:04:58.857Z
   404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_02-01-2027_2.pdf
   introuvable (pas encore publié ?)
 → résultat 2026-12-31 (QUARTE)
-  404  https://lonab.bf/sites/default/files/2026-12/Res_31_12_2026_QUARTE.pdf
+  OK arrivée 14-12-9-4
   404  https://lonab.bf/sites/default/files/2026-10/Res41_15_10_2026.pdf
