@@ -1,4 +1,4 @@
-Dernière exécution : 2026-12-30T21:54:22.493Z
+Dernière exécution : 2026-12-31T14:04:58.857Z
 → journaux/c55cdcd9-JH_PMUB_DU_15-10-2026.pdf
   OK 2026-10-15 · Chantilly · Prix de la Vierge de Lorette (16 partants)
 → journal du 2027-01-01
@@ -19,7 +19,24 @@ Dernière exécution : 2026-12-30T21:54:22.493Z
   404  https://lonab.bf/sites/default/files/2027-01/JH_PMU_DU_01-01-2027_2.pdf
   404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_01-01-2027_2.pdf
   introuvable (pas encore publié ?)
-→ résultat 2026-12-30 (41)
-  OK arrivée 4-7-12-14-16
+→ journal du 2027-01-02
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMUB_DU_02-01-2027.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_02-01-2027.pdf
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMUB_DU_02-01-2027_0.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_02-01-2027_0.pdf
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMUB_DU_02-01-2027_1.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_02-01-2027_1.pdf
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMUB_DU_02-01-2027_2.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_02-01-2027_2.pdf
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMU_DU_02-01-2027.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_02-01-2027.pdf
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMU_DU_02-01-2027_0.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_02-01-2027_0.pdf
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMU_DU_02-01-2027_1.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_02-01-2027_1.pdf
+  404  https://lonab.bf/sites/default/files/2027-01/JH_PMU_DU_02-01-2027_2.pdf
+  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_02-01-2027_2.pdf
+  introuvable (pas encore publié ?)
+→ résultat 2026-12-31 (QUARTE)
+  404  https://lonab.bf/sites/default/files/2026-12/Res_31_12_2026_QUARTE.pdf
   404  https://lonab.bf/sites/default/files/2026-10/Res41_15_10_2026.pdf
-Bilan ajouté pour le 2026-12-30 : arrivée 4-7-12-14-16
