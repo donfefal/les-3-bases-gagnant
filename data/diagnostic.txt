@@ -1,4 +1,4 @@
-Dernière exécution : 2027-01-01T14:43:31.259Z
+Dernière exécution : 2027-01-01T22:00:37.295Z
 → journaux/c55cdcd9-JH_PMUB_DU_15-10-2026.pdf
   OK 2026-10-15 · Chantilly · Prix de la Vierge de Lorette (16 partants)
 → journal du 2027-01-01
@@ -38,23 +38,7 @@ Dernière exécution : 2027-01-01T14:43:31.259Z
   404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_02-01-2027_2.pdf
   introuvable (pas encore publié ?)
 → journal du 2027-01-03
-  404  https://lonab.bf/sites/default/files/2027-01/JH_PMUB_DU_03-01-2027.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_03-01-2027.pdf
-  404  https://lonab.bf/sites/default/files/2027-01/JH_PMUB_DU_03-01-2027_0.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_03-01-2027_0.pdf
-  404  https://lonab.bf/sites/default/files/2027-01/JH_PMUB_DU_03-01-2027_1.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_03-01-2027_1.pdf
-  404  https://lonab.bf/sites/default/files/2027-01/JH_PMUB_DU_03-01-2027_2.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_03-01-2027_2.pdf
-  404  https://lonab.bf/sites/default/files/2027-01/JH_PMU_DU_03-01-2027.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_03-01-2027.pdf
-  404  https://lonab.bf/sites/default/files/2027-01/JH_PMU_DU_03-01-2027_0.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_03-01-2027_0.pdf
-  404  https://lonab.bf/sites/default/files/2027-01/JH_PMU_DU_03-01-2027_1.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_03-01-2027_1.pdf
-  404  https://lonab.bf/sites/default/files/2027-01/JH_PMU_DU_03-01-2027_2.pdf
-  404  https://lonab.bf/sites/default/files/2026-12/JH_PMU_DU_03-01-2027_2.pdf
-  introuvable (pas encore publié ?)
+  OK 2027-01-03 · Paris-Vincennes · Prix de Bourgogne-Amerique Races Q5 - Attele (18 partants)
 → résultat 2027-01-01 (41)
   404  https://lonab.bf/sites/default/files/2027-01/Res41_01_01_2027.pdf
 → résultat 2027-01-01 (QUARTE)
